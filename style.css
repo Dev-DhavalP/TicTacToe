@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #ffebee;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.game-title {
+    margin: 1.6rem 0 0.6rem;
+    font-size: 3.2rem;
+    letter-spacing: 0.2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #222;
+}
+
+.game-title span {
+    display: inline-block;
+    padding: 0.1rem 0.5rem;
+}
+
+.game-title .title-tac {
+    color: #e7334d;
+}
+
+.container {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 0;
+}
+
+.game {
+    height: 64vmin;
+    width: 64vmin;
+    max-width: 600px;
+    max-height: 600px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    /* background-color: #ffffff; 
+    box-shadow: 0 0 1.5rem rgba(0,0,0,0.2);*/
+    box-sizing: border-box;
+}
+
+.box {
+    border: 1px dotted rgba(0, 0, 0, 0.2);
+    background-color: #ffffff;
+    font-size: 8vmin;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    min-height: 0;
+    aspect-ratio: 1 / 1;
+    gap: 0;
+}
+
+.box:nth-child(1) {
+    border-top-left-radius: 1rem;
+}
+
+.box:nth-child(3) {
+    border-top-right-radius: 1rem;
+}
+
+.box:nth-child(7) {
+    border-bottom-left-radius: 1rem;
+}
+
+.box:nth-child(9) {
+    border-bottom-right-radius: 1rem;
+}
+
+.box svg {
+    width: 90%;
+    height: 90%;
+    display: block;
+}
+
+#reset-btn,
+#new-btn {
+    margin: 1rem .5rem 0;
+    padding: 0.85rem 2.2rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .06rem;
+    color: #db3a4f;
+    background-color: #f7df8f;
+    border: 2px solid #f6c849;
+    border-radius: 999px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#reset-btn:hover,
+#new-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.15);
+}
+
+#reset-btn:active,
+#new-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.14);
+}
+
+#msg {
+    color: #000;
+    font-size: 5vmin;
+}
+
+.msg-container {
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.hide {
+    display: none;
+}
