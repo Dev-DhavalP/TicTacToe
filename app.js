@@ -53,7 +53,7 @@ boxes.forEach((box) => {
 });
 
 const showWinner = (winner) => {
-    msg.innerText = `Congs, Winner is ${winner}`;
+    msg.innerText = `congrats, Winner is ${winner}`;
     msgContainer.classList.remove("hide");
     disableBoxes ();
 };
